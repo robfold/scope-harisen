@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "scope-harisen",
+  "description": "Your AI agent needs a tsukkomi. Scope Harisen detects recurring overreach patterns with semantic and private runtime signals.",
+  "owner": {
+    "name": "Rob"
+  },
+  "plugins": [
+    {
+      "name": "scope-harisen",
+      "description": "Tsukkomi detector that names agent overreach, filters runtime candidates, and returns to Mission.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "scope-harisen",
+  "version": "0.1.0",
+  "description": "Tsukkomi detector for AI coding agents. Combines a semantic catalog with private runtime signals and returns the agent to the current Mission.",
+  "author": {
+    "name": "Rob"
+  },
+  "hooks": "./hooks/claude-codex-hooks.json"
+}

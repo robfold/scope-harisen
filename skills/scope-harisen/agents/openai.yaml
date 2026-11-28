@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scope Harisen"
+  short_description: "Detect and stop recurring AI-agent overreach"
+  default_prompt: "Use $scope-harisen to name the agent pattern and return to the current Mission."

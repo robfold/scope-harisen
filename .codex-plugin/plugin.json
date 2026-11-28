@@ -1,0 +1,28 @@
+{
+  "name": "scope-harisen",
+  "version": "0.1.0",
+  "description": "Tsukkomi detector for AI coding agents. Combines a 32-pattern semantic catalog with private runtime signals, filters legitimate exceptions, and returns to the current Mission.",
+  "author": {
+    "name": "Rob"
+  },
+  "license": "MIT",
+  "keywords": ["scope", "tsukkomi", "harisen", "agent-discipline", "productivity"],
+  "skills": "./skills/",
+  "hooks": "./hooks/claude-codex-hooks.json",
+  "interface": {
+    "displayName": "Scope Harisen",
+    "shortDescription": "Your AI agent needs a tsukkomi.",
+    "longDescription": "Detects 32 recurring agent overreach patterns, adds privacy-preserving runtime candidates for seven strong signals, filters legitimate exceptions, then interrupts the detour with a paper-fan joke, evidence, verdict, and recovery action.",
+    "developerName": "Rob",
+    "category": "Productivity",
+    "capabilities": ["Instructions", "Lifecycle hooks", "Runtime signals"],
+    "defaultPrompt": [
+      "Use Scope Harisen to stay on the current Mission.",
+      "Interrupt scope creep and return to Acceptance Criteria.",
+      "Defer drive-by refactors and tool-building."
+    ],
+    "brandColor": "#e43b24",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
