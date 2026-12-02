@@ -5,5 +5,8 @@
   "author": {
     "name": "Rob"
   },
-  "hooks": "./hooks/claude-codex-hooks.json"
+  "hooks": "./hooks/claude-codex-hooks.json",
+  "homepage": "https://github.com/robfold/scope-harisen#readme",
+  "repository": "https://github.com/robfold/scope-harisen",
+  "license": "MIT"
 }
